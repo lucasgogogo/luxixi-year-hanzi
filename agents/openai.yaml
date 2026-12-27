@@ -1,0 +1,4 @@
+interface:
+  display_name: "我的年度汉字"
+  short_description: "聊一件难忘的小事，用一个汉字和三行自己的话画出这一年，交图前检查人物与文字。"
+  default_prompt: "请用 $luxixi-year-hanzi 帮我做一张我的年度汉字海报。"
