@@ -2,7 +2,7 @@
 
 ## 直接复制提示词，免安装
 
-[打开纯文字版](./prompt.txt) · [只看提示词，方便全选复制](https://raw.githubusercontent.com/lucasgogogo/luxixi-year-hanzi/main/prompt.txt)
+[打开纯文字版](./prompt.txt) · [只看提示词，方便全选复制](https://raw.githubusercontent.com/lucasgogogo/luxixi-year-hanzi/refs/heads/main/prompt.txt)
 
 把全文复制到能画图的 AI 对话里。想用手里的空白底图，可以和提示词一起发。没有底图也能画。纯文字版由 AI 排版，字体和位置可能略有变化。
 
