@@ -71,7 +71,7 @@ def page(a):
     if template.count("__PAYLOAD__") != 1:
         raise ValueError("poster.html 需要且只能有一个 __PAYLOAD__ 占位符。")
     layout = hashlib.sha256((ASSETS / "frame.png").read_bytes()).hexdigest()
-    if layout != "06af9124364944f9ef39598fc1235cade3418742adb0221b9625ca6c869803d3":
+    if layout != "4908693ce9d4e19e8188c4460758759f0dfb79bb1927f981adee7b84a27959fc":
         raise ValueError("底版与定稿不一致，请使用完整的原版技能包。")
     if any(len(line) > 20 for line in (a.lines or [])):
         raise ValueError("小结每行最多二十字，请先缩短文字。")

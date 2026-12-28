@@ -1,34 +1,38 @@
 # 我的年度汉字
 
+讲一件今年忘不了的小事，让 AI 选一个汉字，把你记得的那个瞬间画成笔画，再用三行小字写下你的感受。
+
 ## 直接复制提示词，免安装
 
-[打开纯文字版](./prompt.txt) · [只看提示词，方便全选复制](https://raw.githubusercontent.com/lucasgogogo/luxixi-year-hanzi/refs/heads/main/prompt.txt)
+[打开纯文字版](./prompt.txt) · [全选复制提示词](https://raw.githubusercontent.com/lucasgogogo/luxixi-year-hanzi/refs/heads/main/prompt.txt) · [下载深红空白底图](https://github.com/lucasgogogo/luxixi-year-hanzi/releases/latest/download/frame.png)
 
-把全文复制到能画图的 AI 对话里。想用手里的空白底图，可以和提示词一起发。没有底图也能画。纯文字版由 AI 排版，字体和位置可能略有变化。
-
-用语音或打字说一件今年忘不了的事。AI 最多问三次。说完了，随时回一句「可以画了」。人物的动作或物件的轮廓会成为汉字的笔画，下面三行小字写下你的经历、记得的瞬间和当时的感受。
+把提示词全文发到能画图的 AI 对话里。想用同款版式，就把空白底图一起发。没有底图也能画，字体和位置可能略有变化。
 
 ## 安装技能，使用固定底版
 
-想让每张海报的题头、装饰、三行小结和署名位置固定，可以让支持安装技能的 AI 从本仓库安装或更新。复制下面这段话即可。
+[下载最新技能包](https://github.com/lucasgogogo/luxixi-year-hanzi/releases/latest/download/luxixi-year-hanzi.zip) · [查看发行说明](https://github.com/lucasgogogo/luxixi-year-hanzi/releases/latest) · [腾讯官方安装说明](https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Skills-Market)
 
-> 请从 https://github.com/lucasgogogo/luxixi-year-hanzi 的主分支安装或更新「我的年度汉字」技能。请保留完整目录，包括 SKILL.md、assets、scripts 和 agents。装好后检查底版、字体和排版程序是否都在。
+安装过旧版的队友，请更新整个技能包。底图和排版程序要配套使用。安装包里也有免安装版 `prompt.txt` 和同一张空白底图 `assets/frame.png`。
+
+如果需要手动解压，请把压缩包里的全部文件放进同一个 `luxixi-year-hanzi` 文件夹，打开文件夹就能看到 `SKILL.md`。
+
+如果你的 AI 支持从仓库安装技能，可直接发这段话。
+
+> 请从 https://github.com/lucasgogogo/luxixi-year-hanzi 的主分支安装或更新「我的年度汉字」技能。保留完整目录，检查技能说明、底版、字体和排版程序是否齐全。
 
 装好后新开一个对话，发这六个字。
 
 > 我的年度汉字
 
+## 接下来怎么说
+
 AI 会问你「一想到2026年，你脑子里最先浮现的是哪件事？大事小事都行。」
 
 你可以直接说。聊到一个让你难忘的瞬间，讲讲它对你意味着什么。最多问三次，聊够了也可以随时说「可以画了」。聊完就开始画，不用再确认选字和排版。
 
-[旧版安装包 v1.1.0](https://github.com/lucasgogogo/luxixi-year-hanzi/releases/download/v1.1.0/luxixi-year-hanzi.zip) · [发行说明](https://github.com/lucasgogogo/luxixi-year-hanzi/releases/tag/v1.1.0) · [腾讯官方安装说明](https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Skills-Market)
-
-这个旧包不含本次新增的构图要求和对应检查。想用这两项改进，请用上面的纯文字版，或从主分支安装技能。
-
 ### 固定底版的哪些地方会变
 
-小号的年度字、中间藏进故事的大字、下面三行自己的话。其余部分沿用同一张深胭脂红底版，连灯笼、花枝和最后一行署名的位置都一样。
+小号的年度字、中间的藏字画、下面三行自己的话。人物的动作或物件的轮廓会直接构成大字的笔画。其余部分沿用同一张深胭脂红底版，连灯笼、花枝和最后一行署名的位置都一样。
 
 ### 技能版出图需要什么
 
